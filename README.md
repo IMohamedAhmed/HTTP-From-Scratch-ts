@@ -183,12 +183,6 @@ This is a learning project and isn't meant for production. Not implemented yet:
 - [x] `Content-Length` bodies
 - [x] Keep-alive and pipelining
 - [x] Buffered writer
-- [ ] Chunked transfer encoding
-- [ ] Serving static files
-- [ ] Range requests
-- [ ] Caching (`ETag`, `Last-Modified`, `304 Not Modified`)
-- [ ] Compression
-- [ ] WebSockets
 
 ## Acknowledgements
 
